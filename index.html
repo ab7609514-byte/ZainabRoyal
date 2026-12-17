@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZAINAB ROYAL 👑</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Cinzel:wght@500;700;900&display=swap');
+*{box-sizing:border-box}
+body{margin:0;background:#070609;color:white;font-family:Cairo;overflow:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at top,#4b321e,#151019 50%,#050507);z-index:-2}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:-1}
+.star{position:absolute;color:#f4d58c;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{to{opacity:.12;transform:scale(.4)}}
+.page{position:absolute;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:25px 22px;overflow-y:auto;opacity:0}
+.page.active{display:flex;animation:enter .8s forwards}
+@keyframes enter{from{opacity:0;transform:scale(.94) translateY(15px);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes leave{to{opacity:0;transform:scale(1.06);filter:blur(8px)}}
+.crown{font-size:62px;filter:drop-shadow(0 0 22px #e7bf6a);animation:float 3s infinite}
+@keyframes float{50%{transform:translateY(-13px)}}
+.tag{font:11px Cinzel;letter-spacing:4px;color:#d9b66e}
+h1{font:clamp(48px,12vw,88px) Cinzel;margin:15px 0;background:linear-gradient(100deg,#fff3c8,#b98232,#fff0ae);-webkit-background-clip:text;color:transparent}
+.arabic{font-size:clamp(32px,9vw,58px);font-weight:900;color:#efd18d;text-shadow:0 0 30px #c59b4d66}
+h2{color:#e9c77c;font-size:25px}
+p{line-height:2.25;color:#e9dfd0;font-size:15px}
+.line{width:95px;height:1px;background:linear-gradient(90deg,transparent,#e9c77c,transparent);margin:20px auto}
+.card{width:min(100%,510px);padding:28px 22px;border:1px solid #c49c5466;border-radius:25px;background:linear-gradient(145deg,#ffffff12,#ffffff02);box-shadow:0 0 50px #bd903422}
+button{font-family:Cairo;font-weight:900;background:linear-gradient(120deg,#99702f,#f4d58d,#a87931);border:1px solid #f9e8b9;color:#1b1105;padding:14px 30px;border-radius:50px;font-size:15px;margin:12px;cursor:pointer;box-shadow:0 0 28px #d5ac5144}
+button:active{transform:scale(.94)}
+.small{font-size:12px;color:#bfa36e}
+.cake{font-size:85px;animation:float 3s infinite}
+.gift{font-size:75px;animation:float 2s infinite;cursor:pointer}
+.letter{text-align:right;line-height:2.5;color:#f2e7d5;font-size:14px;max-height:55vh;overflow-y:auto;padding:10px}
+.letter::-webkit-scrollbar{width:3px}
+.letter::-webkit-scrollbar-thumb{background:#c7a15c}
+#fire{position:fixed;inset:0;pointer-events:none;z-index:10}
+.back{background:transparent;color:#e8c77d;border:1px solid #c6a45c;box-shadow:none}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<canvas id="fire"></canvas>
+
+<!-- PAGE 1 -->
+<section class="page active" id="p1">
+<div class="crown">♛</div>
+<div class="tag">AN EXCLUSIVE CELEBRATION</div>
+<h1>ZAINAB</h1>
+<div class="arabic">إلى زينب ❤️</div>
+<div class="line"></div>
+<p>هناك يوم يستحق أن يكون مختلفاً...<br>وهذا اليوم هو يومج.</p>
+<button onclick="go(2)">ابدئي المفاجأة ✨</button>
+<div class="small">ROYAL EXPERIENCE • 2026</div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page" id="p2">
+<div class="tag">CHAPTER ONE</div>
+<div class="crown">👑</div>
+<h1>YOUR DAY</h1>
+<div class="arabic">اليوم يومج يا زينب</div>
+<div class="line"></div>
+<div class="card">
+<h2>كل عام وانتي بخير ❤️</h2>
+<p>اليوم مو مجرد تاريخ، اليوم ذكرى ميلاد إنسانة نتمنى إلها كل الخير والسعادة.</p>
+<p>أتمنى هالسنة تكون أجمل بداية لأشياء حلوة تنتظرج.</p>
+</div>
+<button onclick="go(3)">التالي ✨</button>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page" id="p3">
+<div class="tag">CHAPTER TWO</div>
+<h1>THE CAKE</h1>
+<div class="cake">🎂</div>
+<div class="arabic">أمنيـاتج تستاهل تتحقق</div>
+<div class="line"></div>
+<div class="card">
+<div style="font-size:30px">🕯️ 🕯️ 🕯️</div>
+<h2>لحظة الأمنيات</h2>
+<p>أتمنى كل أمنية بقلبج تصير حقيقة، وكل سنة تحمل إلج فرحة أكبر من اللي قبلها.</p>
+</div>
+<button onclick="celebrate();go(4)">عندي رسالة إلج 💌</button>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page" id="p4">
+<div class="tag">A LETTER FROM THE HEART</div>
+<h1 style="font-size:50px">DEAR ZAINAB</h1>
+<div class="card">
+<div class="letter">
+**إلى زينب، صاحبة هذا اليوم الجميل ❤️**
+
+<br><br>
+كل عام وانتي بألف ألف خير، وكل عام والفرحة تسكن قلبج، وكل عام وانتي أقرب لأحلامج وأمنياتج.
+
+<br><br>
+يمكن هاي المعايدة وصلت متأخرة، ويمكن ما لحكت أكون من أول الناس اللي عايدوج، بس ما حبيت يمر عيد ميلادج بدون ما أكتب إلج كلام يليق بهاليوم.
+
+<br><br>
+زينب، أتمنى سنتج الجديدة تكون مختلفة بكل تفاصيلها، أتمنى تكون سنة مليانة ضحكات من القلب، وأخبار تفرحج، ونجاحات تخلّيج فخورة بنفسج.
+
+<br><br>
+أتمنى كل طريق تمشين بيه يوصّلج لشي حلو، وكل باب تتمنين ينفتح ينفتح بوجهج، وكل حلم ببالج يصير يوم من الأيام حقيقة تشوفينها بعينج.
+
+<br><br>
+أتمنى ما تعرفين الحزن إلا لفترة قصيرة، وما تفقدين الأمل مهما صار، وتبقين دائماً قوية وواثقة بنفسج. تستاهلين أيام حلوة وناس صادقة وراحة بال ما تنتهي.
+
+<br><br>
+وأتمنى تضحكين هواية، وتعيشين لحظات ما تنسينها، وتجمعين ذكريات كلما تتذكرينها ترجع لج نفس الفرحة.
+
+<br><br>
+يا رب تكون هاي السنة بداية لكل شي حلو تأجل، وتعويض عن كل لحظة صعبة، وتحقيق لكل أمنية خبّيتيها بقلبج.
+
+<br><br>
+وحتى لو المعايدة تأخرت، فالدعوة الحلوة إلج ما تتأخر: الله يحفظج، ويوفقج، ويكتب لج الخير وين ما تروحين.
+
+<br><br>
+شكراً لأنج جزء من هالدنيا، وأتمنى تبقين دائماً بخير وسعادة.
+
+<br><br>
+**كل عام وانتي بألف خير يا زينب، وعقبال مية سنة من الفرح والنجاح والمحبة. ❤️**
+</div>
+</div>
+<button onclick="go(5)">باقي مفاجأة أخيرة 🎁</button>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page" id="p5">
+<div class="tag">THE SECRET GIFT</div>
+<h1 style="font-size:50px">A SURPRISE</h1>
+<div class="card">
+<div class="gift" onclick="reveal()">🎁</div>
+<h2>هدية خاصة إلج</h2>
+<p>اضغطي على الصندوق حتى تكتشفين آخر مفاجأة.</p>
+<div id="reveal" style="display:none">
+<div class="line"></div>
+<div class="arabic">انتي تستاهلين الفرح كله ❤️</div>
+<p>مو كل الهدايا تنقاس بسعرها، مرات أجمل هدية هي كلمة حلوة وذكرى تبقى بالقلب.</p>
+<div style="font-size:40px">🌹💎✨</div>
+</div>
+</div>
+<button onclick="go(6)">الخاتمة الملكية 👑</button>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page" id="p6">
+<div class="crown">👑</div>
+<div class="tag">FOREVER YOUR SPECIAL DAY</div>
+<h1>ZAINAB</h1>
+<div class="arabic">كل عام وانتي بخير</div>
+<div class="line"></div>
+<div class="card">
+<h2>رسالة أخيرة ❤️</h2>
+<p>أتمنى من كل قلبي تكون أيامچ القادمة أجمل من كل توقعاتچ، وتبقين مبتسمة وسعيدة، وتتحقق كل أمنياتچ.</p>
+<h2>HAPPY BIRTHDAY 🌹</h2>
+</div>
+<div class="small">A LITTLE WEBSITE • A BIG WISH</div>
+<button class="back" onclick="go(1)">إعادة الرحلة ↺</button>
+</section>
+
+<script>
+for(let i=0;i<120;i++){
+let s=document.createElement('span');
+s.className='star';s.textContent='✦';
+s.style.left=Math.random()*100+'%';
+s.style.top=Math.random()*100+'%';
+s.style.fontSize=(8+Math.random()*15)+'px';
+s.style.animationDelay=Math.random()*3+'s';
+document.getElementById('stars').appendChild(s);
+}
+let current=1;
+function go(n){
+let old=document.getElementById('p'+current);
+old.style.animation='leave .35s forwards';
+setTimeout(()=>{
+old.classList.remove('active');
+old.style.animation='';
+current=n;
+let next=document.getElementById('p'+n);
+next.classList.add('active');
+},350);
+}
+function reveal(){
+document.getElementById('reveal').style.display='block';
+celebrate();
+}
+const c=document.getElementById('fire'),ctx=c.getContext('2d');
+let particles=[];
+function resize(){c.width=innerWidth;c.height=innerHeight}
+resize();window.addEventListener('resize',resize);
+function celebrate(){
+for(let j=0;j<5;j++){
+let x=Math.random()*innerWidth,y=Math.random()*innerHeight*.6;
+for(let i=0;i<65;i++){
+let a=2*Math.PI*i/65,v=1+Math.random()*5;
+particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life:85,size:2+Math.random()*4,color:['#f4d58c','#fff0bd','#ff9cbd','#fff'][i%4]});
+}
+}
+}
+function draw(){
+ctx.clearRect(0,0,c.width,c.height);
+particles.forEach(p=>{
+p.x+=p.vx;p.y+=p.vy;p.vy+=.04;p.life--;
+ctx.globalAlpha=Math.max(0,p.life/85);
+ctx.fillStyle=p.color;ctx.fillRect(p.x,p.y,p.size,p.size);
+});
+ctx.globalAlpha=1;
+particles=particles.filter(p=>p.life>0);
+requestAnimationFrame(draw);
+}
+draw();
+</script>
+</body>
+</html>
